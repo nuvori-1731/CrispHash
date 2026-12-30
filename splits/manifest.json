@@ -1,0 +1,191 @@
+{
+  "BACE": {
+    "counts": {
+      "train": 1210,
+      "val": 151,
+      "test": 152
+    },
+    "input_sha256": {
+      "bace.csv": "d7c3b46a688e87ec8489c8e4e0809139e0098ec69c7d3d527f297eedccece921",
+      "bace.txt": "2d98a003fb759ca688911416d380eed16305a1919b0d900d04617c113397e143",
+      "bace/part-000000.npz": "6e8d1797a1ccd6105d853abb73edceb94b7107555b09ba73885fd630bdd886a9"
+    },
+    "split_sha256": "e08fff8806c681f303eca1e46194262deb20859e9da74d3d9ee4ad243f7b2918",
+    "code_sha256": {
+      "0": "28679109e480a2fcd7d62baa010c0e01219d21a044db541a117b7c7f84ccceba",
+      "1": "a9ce90872f1f7c3c915101a65b4e3d1de5f9c238a5d862a413dfc6d0cbbdbb93",
+      "2": "939b9267d063026a58ae5a087c90c401b3636add6a956a29b661604b82cd1dac",
+      "3": "76f45b17996ac34f5d7b213b24b489c95f03cc611692d0bd12e54fc80d116748",
+      "4": "cab951b145a9867eed412aafbeba0b2e2713c86b6582a3d1657790391d1b8c7e"
+    },
+    "prediction_sha256": {
+      "BACE_LR_0.npz": "34603a85e993d277c11e3248e7f745cd7a1e06d5ef7eb612eb114bc543a1d024",
+      "BACE_SVM_0.npz": "db58e4d16c868210c0ba3dadb6fe2d6ad933935f644f82185aa6a456c26e5eb8",
+      "BACE_LR_1.npz": "a66ced3db99f5f763ae13e42fa36748649ad8b84f2332718dedded4e4a1ac10c",
+      "BACE_SVM_1.npz": "9efad031b3aa98c24299b4eb405b415187d4772b585d0850db94f14278267966",
+      "BACE_LR_2.npz": "8a3b8d487cfd99a1c401cf23514bc034f1096a8906dafde8d0032fbf161f2a6b",
+      "BACE_SVM_2.npz": "ad05ed4c1eb6265c3c13015c8c45fe488f5b024b67a7e426ad44ded27d1e432d",
+      "BACE_LR_3.npz": "0271967806597d56d295dd70fa5edef15582fb0d885eea55d019dccff9df7545",
+      "BACE_SVM_3.npz": "4335e449e48ed06d6752cb59ddc0c5f1a7755659c062f76a8327abb7ee4d0c3e",
+      "BACE_LR_4.npz": "8327835d8158f45ac5dc96186136ab67a85bf6e511346558be2d06a21b841bb1",
+      "BACE_SVM_4.npz": "8c8f33f51bc0725952227125ccb506150c0d2d78473fa6f2189f38505a472564"
+    },
+    "probe_positions": [
+      0,
+      1210,
+      1361
+    ],
+    "probe_sha256": {
+      "0": "1ad45edf926e7c42673c6e0a11bff4eccfadbe57e95ff130ad4c092cbaf86846",
+      "1": "4837f8e66d9a2649b7f16a382d4aad9ecfdeb9986d49582a29db599d208ad135",
+      "2": "11dbcaa2e48d5a180f7f473c9c6886b2af3b4f952e16f82ef60a3f1c3442d19a",
+      "3": "608580145a7899a3e92a081fc2ed09085f0e65443c2ae21eb7078e143a054455",
+      "4": "b4b9cdba1232616546aae01ca2a2c77f0bbedcadb97a0bcf8cfee3a59aa5f86e"
+    }
+  },
+  "BBBP": {
+    "counts": {
+      "train": 1631,
+      "val": 203,
+      "test": 205
+    },
+    "input_sha256": {
+      "bbbp.csv": "a61e17872cbec0743a6147dc802a1f7550acfe8dc1053f881f4c42a3ce2dc597",
+      "bbbp.txt": "21f722fa2be016aeafbaa808842f749b3e0c996daeb3ef2cf6a056c78df64dd0",
+      "bbbp/part-000000.npz": "f08ffa6acf06613616c76961cb9c2841dae5863a38f0d81b7794261bab1b7544"
+    },
+    "split_sha256": "d94963edb683e9597722bd2ec1ae4e73e9d87bdb594b4a02490eade17a89b807",
+    "code_sha256": {
+      "0": "2f7ce4d7b8bb8a311fca2833671915c27f8b4b7c31b05b7f8e08ff144a298e65",
+      "1": "4fc729b0c3081659ae1e6b9dc2d9d4b2dfe4dce143eb7b9632030a9a095f68d3",
+      "2": "3263202f8e794f299ab82ab2876ab41fb4b9d433d7d1193781bd88ebbeae7127",
+      "3": "e63c10d4da0da805c7b21db4918732d85038d106c073c0e3e43d514d3b32f1fb",
+      "4": "2e06e49e6e081cac85f46c3f59aa7cb27dc4cb12ab5eb486f921225650d5a301"
+    },
+    "prediction_sha256": {
+      "BBBP_LR_0.npz": "682b1bf2e4f3aed311020498117d47ba8c5f9956a010e1c0a7c7c07a4754a5bb",
+      "BBBP_SVM_0.npz": "20a4027ca974cfbff0678627ad7b964c09dcc09031a9ed70e054f3d9cbd4616a",
+      "BBBP_LR_1.npz": "8e1308f9064dfe91129a7708f21600950317b437b0a7049e71f5e36a883f151f",
+      "BBBP_SVM_1.npz": "3876092d2389eb6bc7db8d35e80c0a39348deaee364299e8f9270131ac513a3a",
+      "BBBP_LR_2.npz": "777057db4f01f5bc961e37653841482a2be49be964b8a87ea2a2f10db27c37e4",
+      "BBBP_SVM_2.npz": "4fa90a2a23b7d1a2b094093ad0780f3f728b03610d61f43b92dd16e9b998fd76",
+      "BBBP_LR_3.npz": "f7567a6a370d8c34a834cd09034afa887e72c84f676b4936a2b4ade903ed9a29",
+      "BBBP_SVM_3.npz": "2ee2e121657e9d17a29140cc856b12fb2b08bb67d911940003d98ed41093f54f",
+      "BBBP_LR_4.npz": "506b963002ca9f7c07db43272723883d7d15b155ac501a2988388e1b7f5a0656",
+      "BBBP_SVM_4.npz": "985ceac96d8bae85e8f036b623f249ecc8f15e35bfcf29f5db412de581bb087d"
+    },
+    "probe_positions": [
+      0,
+      1631,
+      1834
+    ],
+    "probe_sha256": {
+      "0": "b18f66fe2c1522cf4d259c85c2ad624aed4e1bcd1572d920fc110e2ea1657c85",
+      "1": "1147256bd0d583e60e91679b1da06f887842af3d86a6e67f7bfcd9dab2a71255",
+      "2": "a3e8fa79fff786cf35484896e0f6582e88b23fc2f065c3cfc93e2931839930ad",
+      "3": "70a07d189e68a7109670506b3fac05cd2adcb5ad273edad39a6d03ac862e333e",
+      "4": "9d897e418e5871be7814b76d3eaed4597a41d1fac951a75a9faff99c6854c8d1"
+    }
+  },
+  "D4LA": {
+    "counts": {
+      "train": 7829,
+      "val": 868,
+      "test": 2211
+    },
+    "classes": [
+      "budget",
+      "email",
+      "form",
+      "invoice",
+      "letter",
+      "memo",
+      "news_article",
+      "presentation",
+      "resume",
+      "scientific_publication",
+      "scientific_report",
+      "specification"
+    ],
+    "split_sha256": "a695ab238f8303103052c884cea43cb0f86ab7472bd581ca8b3731a28f4e70e3",
+    "code_sha256": {
+      "0": "b4786fcefa74080e29b15f8bf0deb301a5615d615d46536d8c3b6798474289ae",
+      "1": "8efe2b4922d0b74a53eec8ffccb9bf8ed05459fb05ca4ef6dc5dc4d90b62fee8",
+      "2": "09f6525d2986fd3ef66f0f94addef3fcb460dc6f269974079a68eca7b4187f7e",
+      "3": "157e2c589044b23760ac109824fae91b2b85e4455ffddcbb78c91a1be25f9e01",
+      "4": "bb5adcf0866db8df4dd4434f653ca8704cd9e054ce97ef9052dce4355ca6df06"
+    },
+    "prediction_sha256": {
+      "D4LA_LR_0.npz": "9f8f9710c9aacca6a08db731c09be168ce5f8e561440426e983271cb846f7431",
+      "D4LA_SVM_0.npz": "27b4574dfc2d7bf65f99b897a2662d94151f8f9fff72bb63ce69e347a1ca6337",
+      "D4LA_LR_1.npz": "7ac1a768f84a0aa1ceca464df785c10a00bf2fbacc63659b2a3f54709a871d84",
+      "D4LA_SVM_1.npz": "39427482fc8ccee1dc8a2a96dfe03176d09c0925d518be68561158dced0db740",
+      "D4LA_LR_2.npz": "c8f4608cc3cf064da15370541d67c5bc6b8a5d59d64ef2b30ef04ee066a2087e",
+      "D4LA_SVM_2.npz": "e35e4c89629dc99e83e66bbe8c8b86ba787c81ea38f71357d840f136e15b5a81",
+      "D4LA_LR_3.npz": "093d71e9c6a20a8398ce3cee9fee413ce4e250069ffdb24bb8ea0e7cd8c3f407",
+      "D4LA_SVM_3.npz": "856bab60221205846acb665b106dad307a6ce2f5aae5d8488c85dea0ee6dd0b5",
+      "D4LA_LR_4.npz": "da973f178246aafb4c9a47c92290adeb74302e8b6f36aaf50680dcf62ed55686",
+      "D4LA_SVM_4.npz": "5a132ee378a537522caa7a518f5b72deb4e102fb47d06dd6a34b5d4755b2d3a5"
+    },
+    "probe_positions": [
+      0,
+      1,
+      8697
+    ],
+    "probe_sha256": {
+      "0": "2de06795dac45eb6e3e49514fd269142dbb346e8981b341057414a44b2aecf7c",
+      "1": "df8b5151d3ad93ad6adf93028a2b52d21f44a3cc6555fe97e6c63bd4923a5080",
+      "2": "a516048fbcd1c87021caed769332d34fecd323abe85265934ba400cb6eb961c7",
+      "3": "650f8539159949c4bf2a28018637d475f8d554dcdcc2df32a35d3d49dd941145",
+      "4": "f65f61e90d1b665a30f9550cf51b044cc6ecc27c9b5ab98b91b51e886831c45a"
+    }
+  },
+  "DocLayNet": {
+    "counts": {
+      "train": 60729,
+      "val": 5854,
+      "test": 14280
+    },
+    "classes": [
+      "financial_reports",
+      "scientific_articles",
+      "laws_and_regulations",
+      "government_tenders",
+      "manuals",
+      "patents"
+    ],
+    "split_sha256": "d6bb75f40c0805a308dd925e12d4847df3848c2b0413e05e564ea8eacbd2c7c4",
+    "code_sha256": {
+      "0": "80af72ab27bcae6b2527cdae72c928afb53f728f086ee103d2d803826636494e",
+      "1": "4a81f4b98c57b7a1698058f52d5a662b173397d8d346da48ed1b0b5a6296a39f",
+      "2": "45bd9afb8e28ca619444c18e262d7d2f82cdc64521cb89abd1fea3be0a1f689a",
+      "3": "ae1f2c4ffaf5c0e85bcab12338439365addc93cbc86ce4a4c479418589e3a454",
+      "4": "d02edcae128434e56276fd3eaba205821e611d061c3cfece69d3da247ea36625"
+    },
+    "prediction_sha256": {
+      "DocLayNet_LR_0.npz": "99bbc65c84736bb5241d4ab7d74484c6a77db5b02575b561d5e29fac0117a061",
+      "DocLayNet_SVM_0.npz": "ea418db1fecebe9553da2466d25868f041f0a16cd451d7408266745d46e515cf",
+      "DocLayNet_LR_1.npz": "66eb9e99436633bb0f954b3c1dbca2fda3c7b4b2099f1b1982ebe1f992d061f6",
+      "DocLayNet_SVM_1.npz": "26175139b7d880fc55b6669d9acdc2057d6451a5ca75550ee903274caf2a0532",
+      "DocLayNet_LR_2.npz": "c611597287b2afd317e384e18161ba19fd48dcbbdc1228c7acffa48256e0b3aa",
+      "DocLayNet_SVM_2.npz": "6181a13bf112390aa1a9e859c7873f7561cbf367eab3031e1367dbe1f33d64b0",
+      "DocLayNet_LR_3.npz": "66a77dc15891cee25ddb4d5a9c90ee00942dbc0dd89a6c13cc831ae733dcc5a5",
+      "DocLayNet_SVM_3.npz": "c479563d17a35dc333e413a2a6b94860df6571cd6be203af8d0aa1ce0792c19f",
+      "DocLayNet_LR_4.npz": "2587a4fc4da3100c21e6bb89785c712bbd30458c3ccc75dc4656b5a57227f94c",
+      "DocLayNet_SVM_4.npz": "13ba305845732f596cc41b614a799e358b13448adc6269f27a841d7cc42e3e5d"
+    },
+    "probe_positions": [
+      0,
+      60729,
+      66583,
+      60
+    ],
+    "probe_sha256": {
+      "0": "b4b80ee62a67da0cedb4e8f7a0f0efbd586b8c69e05276b42c241f2e7e5eb927",
+      "1": "e20c2bf79451379c7c8fbcd610899ca6b7b7a733c6d457998850dc09d2769b82",
+      "2": "2be02fe340c79c90e56c14e6fb519f3d2a2d180d77f09d78a43c3a3bc7447a85",
+      "3": "b87656f41b9910157b439d4f068318556e13e0edf8e17dcd7757e5b265565ebf",
+      "4": "0f313c628912a433e108efe466c213b3059e7194dbc614b62634dc29dff6a9c6"
+    }
+  }
+}
